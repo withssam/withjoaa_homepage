@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>시네마틱 분석 보고서</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        :root {
+            --primary-dark: #00424a;
+            --primary-light: #edfcff;
+            --secondary-dark: #273f43;
+            --secondary-light: #dbf6fa;
+            --tertiary-dark: #2f3b58;
+            --tertiary-light: #bac6ea;
+            --background-color: #cde7ec;
+            --error-color: #de3730;
+            --neutral-dark: #393c3d;
+            --neutral-light: #f8fafa;
+        }
+
+        body {
+            font-family: 'Noto Sans KR', sans-serif; /* Using a common Korean font */
+            background-color: var(--background-color);
+            color: var(--neutral-dark);
+            line-height: 1.6;
+        }
+
+        h1, h2, h3 {
+            color: var(--primary-dark);
+            font-weight: 700;
+        }
+
+        .section-card {
+            background-color: var(--primary-light);
+            border-radius: 0.75rem; /* rounded-xl */
+            padding: 1.5rem; /* p-6 */
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06); /* shadow-md */
+        }
+
+        .english-prompt-card {
+            background-color: var(--tertiary-light);
+            color: var(--tertiary-dark);
+            border-left: 8px solid var(--tertiary-dark);
+            border-radius: 0.75rem; /* rounded-xl */
+            padding: 1.5rem; /* p-6 */
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05); /* shadow-lg */
+            font-style: italic;
+        }
+
+        .pdf-save-instructions {
+            background-color: var(--secondary-dark);
+            color: var(--neutral-light);
+            border-radius: 0.75rem; /* rounded-xl */
+            padding: 1.5rem; /* p-6 */
+            text-align: center;
+            font-weight: 600;
+            font-size: 1.125rem; /* text-lg */
+        }
+
+        /* Custom Tailwind configuration */
+        .tailwind-config {
+            display: none; /* Hide this element */
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            dark: '#00424a',
+                            light: '#edfcff',
+                        },
+                        secondary: {
+                            dark: '#273f43',
+                            light: '#dbf6fa',
+                        },
+                        tertiary: {
+                            dark: '#2f3b58',
+                            light: '#bac6ea',
+                        },
+                        background: '#cde7ec',
+                        error: '#de3730',
+                        neutral: {
+                            dark: '#393c3d',
+                            light: '#f8fafa',
+                        },
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="min-h-screen flex flex-col">
+    <div class="container mx-auto p-4 md:p-8 lg:p-12 flex-grow">
+        <header class="text-center mb-8 md:mb-12">
+            <h1 class="text-4xl md:text-5xl font-extrabold mb-2 text-primary-dark">시네마틱 분석 보고서</h1>
+            <p class="text-lg md:text-xl text-secondary-dark">장면 분석 및 감성 노트</p>
+        </header>
+
+        <main class="space-y-8 md:space-y-12">
+            <!-- English Style Lock Prompt Section -->
+            <section class="english-prompt-card">
+                <h2 class="text-2xl md:text-3xl font-bold mb-4 text-tertiary-dark">English Style Lock Prompt</h2>
+                <p class="text-base md:text-lg">The scene is steeped in a soft, warm glow, where gentle sunlight filters through, casting delicate window shadows that dance quietly across a checkered blanket. A muted palette of earthy beige, soft green, creamy off-white, and faint orange hues imbues the atmosphere with a profound sense of nostalgic peace and tender contemplation. The visual rhythm is serene and unhurried, inviting a lingering gaze over the subtly faded instant photos and handwritten notes, evoking the quiet passage of time and cherished memories. Textural richness is palpable through the cozy, inviting weave of the blanket, the crisp, slightly worn edges of paper, and the distinct, filmic grain of the vintage photographs, all softly illuminated to enhance their intimate, tangible qualities. This interplay creates an emotional depth, suggesting untold stories held within these tranquil, sunlit moments.</p>
+            </section>
+
+            <!-- Korean Cinematic Analysis Section -->
+            <section class="section-card">
+                <h2 class="text-2xl md:text-3xl font-bold mb-4">시네마틱 분석</h2>
+                <div class="space-y-4 text-base md:text-lg">
+                    <p><strong>감성 (Emotional Tone):</strong><br>따뜻한 그리움과 아련한 추억이 가득합니다. 햇살 아래 평화롭게 놓인 물건들은 소박한 행복과 깊은 사색의 순간을 전해요.</p>
+                    <p><strong>분위기 (Atmospheric Structure):</strong><br>창문 그림자가 드리운 담요 위, 부드러운 햇살이 아늑하고 고요한 공간을 만들어요. 빛과 그림자의 조화가 정적인 분위기에 깊이를 더합니다.</p>
+                    <p><strong>시각적 질감 (Visual Texture):</strong><br>담요의 포근한 천, 종이 노트의 바스락거림, 즉석 사진의 필름 질감이 오감을 깨웁니다. 따스한 빛이 질감을 더욱 생생하게 드러내죠.</p>
+                    <p><strong>시네마틱 스타일 (Cinematic Style):</strong><br>주인공의 시선처럼 클로즈업된 이 장면은 서정적인 영화의 한 컷 같아요. 부드러운 초점과 색감이 숨겨진 이야기를 상상하게 합니다.</p>
+                    <p><strong>색감 (Emotive Palette):</strong><br>베이지, 연두색, 미색, 주황색이 어우러져 따스하고 편안해요. 즉석 사진의 바랜 색감은 지나간 기억에 대한 노스탤지어를 더합니다.</p>
+                    <p><strong>몰입 유도 디테일 (Immersive Detail):</strong><br>'이유 - XIUMIN', '행복하세요~' 손글씨는 개인적인 이야기를, 즉석 사진 속 트레일러는 누군가의 여행 일기를 엿보는 듯한 몰입감을 선사합니다.</p>
+                </div>
+            </section>
+
+            <!-- Korean Emotive Note Section -->
+            <section class="section-card">
+                <h2 class="text-2xl md:text-3xl font-bold mb-4">감성 노트</h2>
+                <div class="space-y-4 text-base md:text-lg">
+                    <p>이 장면은 따뜻한 햇살 아래 아련한 추억과 조용한 그리움을 느끼게 합니다. 소박한 물건들이 주는 평화로움과 편안함이 마음을 감싸는 듯해요.</p>
+                    <p>이런 분위기는 지나간 기억, 소중한 순간, 내면의 성찰, 혼자만의 여행, 그리고 작지만 확실한 행복을 다루는 이야기에 어울립니다.</p>
+                    <p>관객들에게는 각자의 소중한 추억을 떠올리게 하고, 잊고 있던 평온한 감정을 일깨워 줄 수 있습니다. 잠시 멈춰 서서 삶의 작은 행복을 음미하게 만드는 따뜻한 위로를 선사할 수 있을 거예요.</p>
+                </div>
+            </section>
+        </main>
+
+        <footer class="mt-12 md:mt-16">
+            <div class="pdf-save-instructions">
+                인쇄 기능을 사용하여 PDF로 저장하세요.
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
